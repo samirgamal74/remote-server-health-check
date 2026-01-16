@@ -1,0 +1,21 @@
+# =========================
+# Server List for Health Check
+# =========================
+# ضع هنا عنوان الـ IP أو اسم الـ Host لكل سيرفر
+# مثال:
+# 192.168.1.10
+# server.example.com
+# =========================
+
+# Development Servers
+192.168.1.101
+192.168.1.102
+
+# Staging Servers
+192.168.2.201
+192.168.2.202
+
+# Production Servers
+prod-db.example.com
+prod-app.example.com
+prod-web.example.com
